@@ -2,9 +2,9 @@
 
 ## The paintings
 
-Nineteen of the twenty paintings in `art/originals/` were downloaded from
-**The Free Catholic Gallery** at [sdcason.com](https://sdcason.com/), run by
-**Shalone Cason**. That site licenses the images it posts for free under the
+Nineteen of the twenty paintings were downloaded from **The Free Catholic
+Gallery** at [sdcason.com](https://sdcason.com/), run by **Shalone Cason**.
+That site licenses the images it posts for free under the
 [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
 The underlying works are public domain, and some individual gallery pages say
 so; the gallery's blanket licence is CC BY 4.0, so the images are credited
@@ -20,10 +20,11 @@ to Abraham Hondius below.
 For this theme the source images were cropped (mostly to remove scanner or
 paper edges), colour- and contrast-adjusted, blurred and darkened to form a
 backdrop, placed in a gold frame, given a caption, and resized to 3440×1440.
-The originals in `art/originals/` are the unmodified downloaded files. The
-wallpapers in `paintings/` are the adapted versions. The cursor theme, the
-crucifix badge and the login chime are original work, not derived from the
-paintings.
+The originals are the unmodified downloaded files, kept in the companion
+[omarchy-rosary-tools](https://github.com/whelanh/omarchy-rosary-tools)
+repository at `art/originals/`. The wallpapers in `backgrounds/` are the
+adapted versions. The cursor theme, the crucifix badge and the login chime are
+original work, not derived from the paintings.
 
 ### Attribution
 
@@ -63,22 +64,9 @@ photograph (3,895 × 2,998; accession 1974.368). The Gaulli page on the gallery
 titles the work *The Ascension of Our Lady*; the theme uses it for the
 Assumption mystery, as the gallery does.
 
-## Audio
+## Artwork and licence
 
-The login chime (`extras/login.wav`) is trimmed from **G20-12-Mission Bells**
-by **craigsmith** on Freesound, released under
-[CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-
-Source: <https://freesound.org/people/craigsmith/sounds/438227/>
-
-The spoken slate at the start was removed, the first four actual bell tolls
-were kept, and the clip was faded and levelled. The source recording is
-`art/originals/mission-bells.mp3`.
-
-## Code and generated artwork
-
-The theme code, cursor drawings, badge, the chime edit and the framed/captioned
-wallpaper treatment are MIT licensed; see [LICENSE](LICENSE). The underlying
-paintings remain in the public domain. The chime's source recording is CC0 (see
-Audio above). The CC BY 4.0 attribution above applies to the image files
-supplied by The Free Catholic Gallery.
+The cursor drawings, the crucifix badge, the framed/captioned wallpaper
+treatment and the theme files are MIT licensed; see [LICENSE](LICENSE). The
+underlying paintings remain in the public domain. The CC BY 4.0 attribution
+above applies to the image files supplied by The Free Catholic Gallery.
