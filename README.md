@@ -50,13 +50,13 @@ rebuild.
 
 ## The daily rotation
 
-The theme on its own is static: you choose a painting, or let Omarchy cycle
-through them. The traditional weekday rotation is optional and lives in the
-tools repository. On install there, `rosary-daily` puts the five paintings of
-the day into `~/.config/omarchy/backgrounds/rosary/` and sets one as the
-wallpaper. Keeping them out of the theme folder means a theme update never
-touches them. A systemd user timer checks every fifteen minutes, so the set
-changes shortly after midnight even if the machine stays on. If you use the
+The theme on its own is static: you choose one of the twenty paintings in
+Omarchy's background picker. The traditional weekday rotation is optional and
+lives in the tools repository. On install there, `rosary-daily` puts the five
+paintings of the day into `~/.config/omarchy/backgrounds/rosary/` and sets one
+as the wallpaper. Keeping them out of the theme folder means a theme update
+never touches them. A systemd user timer checks every fifteen minutes, so the
+set changes shortly after midnight even if the machine stays on. If you use the
 `dizziee.auto-wallpaper` plugin, it keeps cycling through those five; otherwise
 `rosary-daily` advances through them itself every 30 minutes. The tools also
 install an Omarchy `theme-set` hook and a `post-boot` hook, so switching back
